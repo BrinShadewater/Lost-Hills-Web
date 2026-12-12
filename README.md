@@ -2,7 +2,9 @@
 
 ![Licence](https://img.shields.io/badge/licence-all%20rights%20reserved-lightgrey?style=flat-square) ![Live](https://img.shields.io/badge/live-losthills.net-brightgreen?style=flat-square) ![Shadewater Labs](https://img.shields.io/badge/Shadewater%20Labs-%E2%9A%97%EF%B8%8F-6b4fa2?style=flat-square)
 
-Static website for **Lost Hills Online**, the restored municipal information network of Lost Hills, Washington.
+[Lost Hills Online](https://losthills.net/) is the restored 1993 municipal network of a fictional town in Washington.
+
+Start with the [Systems Conference packet](https://losthills.net/conference.html), check [CommunityNet](https://losthills.net/community.html) or catch up on [the local news](https://losthills.net/news.html). The Clerk's Office appreciates your patience.
 
 The site is built as an in-world archive: city pages, public notices, local businesses, restricted records, civic infrastructure, and the visual texture of a dormant 1990s municipal web system brought back online. It should feel like somebody found a backup tape in a filing cabinet and decided the town deserved one more login prompt.
 
@@ -78,7 +80,7 @@ The site is configured for static hosting. Keep canonical URLs, sitemap entries,
 ## ✅ Review Checklist
 
 - Preview locally.
-- Run `python scripts/check_site.py` — internal links resolve, every public page is in
+- Run `python scripts/check_site.py` — check internal links, `srcset` and CSS `url()` references. Every public page belongs in
   `sitemap.xml`, nothing under `restricted/` is advertised. CI runs the same check on
   every pull request and push to `main`.
 - Review image paths and alt text where present.
