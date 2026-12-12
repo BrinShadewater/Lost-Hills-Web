@@ -4,11 +4,19 @@
 
 [Lost Hills Online](https://losthills.net/) is the restored 1993 municipal network of a fictional town in Washington.
 
-Start with the [Systems Conference packet](https://losthills.net/conference.html), check [CommunityNet](https://losthills.net/community.html) or catch up on [the local news](https://losthills.net/news.html). The Clerk's Office appreciates your patience.
+## Your first visit
 
-The site is built as an in-world archive: city pages, public notices, local businesses, restricted records, civic infrastructure, and the visual texture of a dormant 1990s municipal web system brought back online. It should feel like somebody found a backup tape in a filing cabinet and decided the town deserved one more login prompt.
+The Clerk’s Office recommends starting with the paperwork. For once, that’s good advice.
 
-## 📟 What This Site Does
+1. **[Collect your conference packet](https://losthills.net/conference.html).** Find the 11am keynote on Monday, May 17. Remember its title.
+2. **[Stop by CommunityNet](https://losthills.net/community.html).** Look for the *SASC 1993* board. Check who last posted there, and when.
+3. **[Read the local paper](https://losthills.net/news.html).** Find that keynote title in the headlines. Compare the opening day the city planned with the one the paper remembers.
+
+You can take it from there. Please return the packet to the Clerk’s Office on your way out.
+
+## 📟 Inside the archive
+
+The city pages, public notices, local businesses and restricted records should feel like somebody found a backup tape in a filing cabinet and decided the town deserved one more login prompt.
 
 - Presents a fictional municipal web portal as if recovered from an old civic network.
 - Collects public city pages, business listings, council material, conference pages, and community notices.
